@@ -44,4 +44,6 @@ de prompt, de jailbreak et d'obfuscation.
 - Mettre en place une limitation de débit et des délais d'expiration sur l'API
 
 ## Auteur
-Nom — LinkedIn
+Nom : Mahdi FAHS
+      Mathias DURIEUX
+Avec l'aide d'un environnement TCM Security
